@@ -1,0 +1,47 @@
+
+//<BUTTONS (a.btn+tab)>====================================================================================================
+.btn {
+	display: inline-flex;
+	padding: 9.5px 28.5px;
+	font-size: 16px;
+	color: #333b46;
+	border: 1px solid #333b46;
+	border-radius: 18.5px;
+	transition: all 0.5s ease 0s;
+	&_white{
+		color: #fff;
+		border: 1px solid #fff;
+	}
+	@media (min-width: 768px) {
+		&:hover {
+			color: #fff;
+			background-color: #19bd9a;
+			transform: translate(2px);
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+		}
+	}
+}
+.submit{
+	background-color: #19bd9a;
+	color: #fff;
+	letter-spacing: 0.01em;
+	font-size: 14px;
+	height: 40px;
+	flex: 0 1 150px;
+	display: block;
+	transition: all 0.3s ease 0s;
+		@media (min-width:$md3+px){
+			 &:hover{
+				 background-color:#1ca587;
+				 box-shadow: 0 0 5px rgba(73, 29, 230, 0.6); 
+			 } 
+		}
+	&_width_height_font{
+		flex: 0 1 100%;
+		height: 53px;
+		font-size: 16px;
+	}
+	@media (max-width:$md4+px){
+		flex: 0 1 100%;
+  }
+}

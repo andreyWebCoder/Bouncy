@@ -1,0 +1,185 @@
+//<ОСНОВНОЙ БЛОК>====================================================================================================
+.progress {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 3px;
+	background-color: rgb(233, 50, 50);
+	z-index: 10;
+	display: none;
+	&._scroll {
+		display: block;
+	}
+}
+
+.title {
+	font-family: "SourceSansPro";
+	font-size: 20px;
+	line-height: math.div(20, 12);
+	font-weight: 300;
+	text-transform: uppercase;
+	letter-spacing: 0.2em;
+	color: #333b46;
+	&_white {
+		color: #fff;
+	}
+}
+.text {
+	font-size: 14px;
+	line-height: math.div(25, 14);
+	letter-spacing: 0.05em;
+	max-width: 460px;
+	&_white {
+		color: #b2b3b3;
+	}
+}
+.lebel {
+	font-size: 20px;
+	line-height: math.div(28, 20);
+	letter-spacing: 0.04em;
+	color: #464646;
+	letter-spacing: 0.05em;
+}
+.link {
+	display: inline-flex;
+	width: 53px;
+	height: 53px;
+	background-color: #81868e;
+	font-size: 30px;
+	color: #fff;
+	border-radius: 50%;
+	align-items: center;
+	justify-content: center;
+
+	transition: all 0.4s ease 0s;
+	@media (max-width: $md3+px) {
+		width: 45px;
+		height: 45px;
+		font-size: 26px;
+	}
+	&:last-child {
+		margin-right: 0;
+	}
+	&._active {
+		background-color: #19bd9a;
+		transform: scale(1.1);
+	}
+}
+.text2 {
+	font-size: 16px;
+	line-height: math.div(28, 16);
+	letter-spacing: 0.05em;
+	&_font {
+		font-size: 14px;
+		line-height: math.div(25, 14);
+		letter-spacing: 0.05em;
+	}
+	&_green {
+		font-weight: 700;
+		color: #19bd9a;
+	}
+	&_bold {
+		font-weight: 700;
+		color: #636971;
+	}
+}
+
+._pagging {
+	text-align: center;
+	.swiper-pagination-bullet {
+		width: 10px;
+		height: 10px;
+		border: 1px solid #19bd9a;
+		background-color: #fff;
+		border-radius: 50%;
+		display: inline-block;
+		cursor: pointer;
+	}
+	.swiper-pagination-bullet-active {
+		background-color: #19bd9a;
+	}
+	&_white {
+		.swiper-pagination-bullet {
+			border: 1px solid #fff;
+			background-color: transparent;
+		}
+		.swiper-pagination-bullet-active {
+			background-color: #fff;
+		}
+	}
+}
+//</ОСНОВНОЙ БЛОК>====================================================================================================
+//<ГОТОВЫЕ КЛАССЫ>====================================================================================================
+//====================================================================================================
+._ibg {
+	position: relative;
+	img {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		top: 0;
+		left: 0;
+		object-fit: cover;
+	}
+}
+body.ie {
+	._ibg {
+		background-position: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+	}
+	._ibg img {
+		width: 0;
+		height: 0;
+		opacity: 0;
+		visibility: hidden;
+	}
+}
+//====================================================================================================
+//====================================================================================================
+._swiper {
+	overflow: hidden;
+	//.swiper-wrapper
+	.swiper-wrapper {
+		width: 100%;
+		height: 100%;
+		box-sizing: content-box;
+		display: flex;
+		position: relative;
+	}
+	&.swiper-container-vertical {
+		.swiper-wrapper {
+			flex-direction: column;
+		}
+	}
+	&.swiper-container-autoheight {
+		.swiper-wrapper {
+			align-items: flex-start;
+		}
+	}
+}
+.swiper-container-initialized {
+	.swiper-slide {
+		flex-shrink: 0;
+		// transition-property: transform;
+	}
+}
+.swiper-container-android {
+	.swiper-slide,
+	.swiper-wrapper {
+		transform: translate3d(0px, 0, 0);
+	}
+}
+.swiper-button-lock {
+	display: none !important;
+}
+//====================================================================================================
+._tabs-block {
+	display: none;
+	&._active {
+		display: block;
+	}
+}
+//======================================================================================================================
+//</ГОТОВЫЕ КЛАССЫ>====================================================================================================

@@ -1,0 +1,81 @@
+@font-face {
+	font-family: "icons";
+	font-display: swap;
+	src: url("../fonts/icons.woff") format("woff"), url("../fonts/icons.woff2#icons") format("woff2");
+	font-weight: normal;
+	font-style: normal;
+	font-display: block;
+}
+%ic {
+	font-family: "icons";
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	line-height: 1;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+[class^="_icon-"],
+[class*=" _icon-"] {
+	&:before {
+		@extend %ic;
+		display: block;
+	}
+}
+
+._icon-angle-down:before {
+	content: "\e900";
+ }
+ ._icon-call:before {
+	content: "\e901";
+ }
+ ._icon-facebook:before {
+	content: "\e902";
+ }
+ ._icon-in:before {
+	content: "\e903";
+	color: #fff;
+ }
+ ._icon-instagram:before {
+	content: "\e904";
+	color: #fff;
+ }
+ ._icon-joy:before {
+	content: "\e905";
+ }
+ ._icon-light:before {
+	content: "\e906";
+ }
+ ._icon-like:before {
+	content: "\e907";
+ }
+ ._icon-link:before {
+	content: "\e908";
+ }
+ ._icon-mail:before {
+	content: "\e909";
+ }
+ ._icon-map-marker:before {
+	content: "\e90a";
+ }
+ ._icon-mouse:before {
+	content: "\e90b";
+ }
+ ._icon-paint:before {
+	content: "\e90c";
+ }
+ ._icon-plug:before {
+	content: "\e90d";
+ }
+ ._icon-tools:before {
+	content: "\e90e";
+ }
+ ._icon-twitter:before {
+	content: "\e90f";
+ }
+ ._icon-v:before {
+	content: "\e910";
+	color: #fff;
+ }
