@@ -649,7 +649,7 @@ body.ie ._ibg img {
   min-height: 100vh;
 }
 
-.no-webp .header__wrapper{
+._no-webp .header__wrapper{
   background: url("../img/header/bg.jpg") 0 0/cover no-repeat; }
 
 .header__wrapper {
@@ -1206,7 +1206,7 @@ body.ie ._ibg img {
   overflow: hidden;
 }
 
-.no-webp .footer-featured{
+._no-webp .footer-featured{
   background: url("../img/featured/04.jpg") 0 0/cover no-repeat; }
 
 .footer-featured {
@@ -1386,7 +1386,7 @@ body.ie ._ibg img {
           transform: translate(0%, 0%);
 }
 
-.no-webp .impressed{
+._no-webp .impressed{
   background: #f3f3f3 url("../img/impressed/rectangle_bg.jpg") 0 0/cover no-repeat; }
 
 .impressed {
@@ -1703,7 +1703,7 @@ body.ie ._ibg img {
   margin: 0;
 }
 
-.no-webp .footer-portfolio{
+._no-webp .footer-portfolio{
   background: url("../img/portfolio/portfolio_bg.jpg") 0 0/cover no-repeat; }
 
 .footer-portfolio {
@@ -1882,7 +1882,7 @@ body.ie ._ibg img {
           transform: translate(0, -100%);
 }
 
-.no-webp .footer-team{
+._no-webp .footer-team{
   background: url("../img/team/team_bg.jpg") 0 0/cover no-repeat; }
 
 .footer-team {
@@ -1996,7 +1996,7 @@ body.ie ._ibg img {
   margin: 0;
 }
 
-.no-webp .news{
+._no-webp .news{
   background: url("../img/news/news_bg.jpg") 0 0/cover no-repeat; }
 
 .news__header {
@@ -2226,7 +2226,7 @@ body.ie ._ibg img {
   font-size: 24px;
 }
 
-.no-webp .subscribe-us{
+._no-webp .subscribe-us{
   background: url("../img/subscribe-us/subscribe_bg.jpg") 0 0/cover no-repeat; }
 
 .subscribe-us {
@@ -3315,16 +3315,16 @@ body.ie ._ibg img {
   }
 }
 
-.webp .header__wrapper{ background: url(../img/header/bg.webp) 0 0/cover no-repeat; }
+._webp .header__wrapper{ background: url(../img/header/bg.webp) 0 0/cover no-repeat; }
 
-.webp .footer-featured{ background: url(../img/featured/04.webp) 0 0/cover no-repeat; }
+._webp .footer-featured{ background: url(../img/featured/04.webp) 0 0/cover no-repeat; }
 
-.webp .impressed{ background: #f3f3f3 url(../img/impressed/rectangle_bg.webp) 0 0/cover no-repeat; }
+._webp .impressed{ background: #f3f3f3 url(../img/impressed/rectangle_bg.webp) 0 0/cover no-repeat; }
 
-.webp .footer-portfolio{ background: url(../img/portfolio/portfolio_bg.webp) 0 0/cover no-repeat; }
+._webp .footer-portfolio{ background: url(../img/portfolio/portfolio_bg.webp) 0 0/cover no-repeat; }
 
-.webp .footer-team{ background: url(../img/team/team_bg.webp) 0 0/cover no-repeat; }
+._webp .footer-team{ background: url(../img/team/team_bg.webp) 0 0/cover no-repeat; }
 
-.webp .news{ background: url(../img/news/news_bg.webp) 0 0/cover no-repeat; }
+._webp .news{ background: url(../img/news/news_bg.webp) 0 0/cover no-repeat; }
 
-.webp .subscribe-us{ background: url(../img/subscribe-us/subscribe_bg.webp) 0 0/cover no-repeat; }
+._webp .subscribe-us{ background: url(../img/subscribe-us/subscribe_bg.webp) 0 0/cover no-repeat; }
